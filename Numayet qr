@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Numayet QR Hub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial;
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    h1 {
+      margin-bottom: 10px;
+    }
+    .card {
+      background: #1e293b;
+      padding: 15px;
+      margin: 10px;
+      border-radius: 12px;
+    }
+    a {
+      display: block;
+      text-decoration: none;
+      background: #22c55e;
+      color: white;
+      padding: 12px;
+      margin: 8px 0;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    a:hover {
+      background: #16a34a;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>👋 Welcome to Numayet</h1>
+  <p>Scan QR → All Links Here</p>
+
+  <div class="card">
+    <a href="https://facebook.com/">📘 Facebook</a>
+    <a href="https://wa.me/8801XXXXXXXXX">💬 WhatsApp</a>
+    <a href="tel:+8801XXXXXXXXX">📞 Call Me</a>
+    <a href="mailto:your@email.com">📧 Email</a>
+    <a href="https://youtube.com/">▶️ YouTube</a>
+  </div>
+
+  <div class="card">
+    <h3>💰 Payment</h3>
+    <a href="#">📱 bKash</a>
+    <a href="#">💳 Nagad</a>
+  </div>
+
+  <p>© 2026 Numayet</p>
+
+</body>
+</html>
